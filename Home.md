@@ -10,16 +10,16 @@
 1. Managing Client Deposits
 * [Functional Requirement 1.1](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
 * [Functional Requirement 1.2](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
-1. Scheduling Follow-Up Appointments
+2. Scheduling Follow-Up Appointments
 * [Functional Requirement 2.1](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
 * [Functional Requirement 2.2](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
-1. Managing Artist Availability and Leave
+3. Managing Artist Availability and Leave
 * [Functional Requirement 3.1](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
 * [Functional Requirement 3.2](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
-1. Generating Financial Reports
+4. Generating Financial Reports
 * [Functional Requirement 4.1](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
 * [Functional Requirement 4.2](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
-1. Deposit Verification to Book Appointments
+5. Deposit Verification to Book Appointments
 * [Functional Requirement 5.1](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
 * [Functional Requirement 5.2](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
 
