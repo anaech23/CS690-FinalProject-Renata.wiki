@@ -24,4 +24,5 @@
 * [Functional Requirement 5.2](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
 
 **Non-Functional Requirements**
-* Integrity: Because sensitive data is being used (e.g., client card information), data must be protected from loss. We also need correct data to give accurate revenue information.
+* **Integrity:** Ensures data is correct and consistent across the system and produces accurate information for revenue reports.
+* **Security:** Because sensitive data is being used within the system (e.g., client card information), data must be protected from attacks and unauthorized access.
