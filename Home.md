@@ -1,7 +1,7 @@
 **Welcome to the CS690-FinalProject-Renata wiki!**
 
 **Scenario: A Day in the Life of Renata**
-* Renata works front desk at Harlow Street Tattoo Studio, juggling artist schedules, client bookings & deposits, and profits from services.
+* Renata works front desk at Harlow Street Tattoo Studio, juggling artist schedules, client bookings, deposits, and profits from services.
 
 **Business Requirements**
 * The purpose of this project is to create a centralized system that allows for scheduling appointments, tracking client deposits, and reporting financial information that will eliminate scheduling errors, time-consuming deposit searches, and provide accurate studio revenue information.
@@ -22,3 +22,6 @@
 1. Deposit Verification to Book Appointments
 * [Functional Requirement 5.1](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
 * [Functional Requirement 5.2](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
+
+**Non-Functional Requirements**
+* Integrity: Because sensitive data is being used (e.g., client card information), data must be protected from loss. We also need correct data to give accurate revenue information.
