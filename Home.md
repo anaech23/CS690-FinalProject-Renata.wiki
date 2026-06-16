@@ -1,19 +1,19 @@
 # **Welcome to the CS690-FinalProject-Renata wiki!**
 
 ### **Scenario: A Day in the Life of Renata**
-Morning
+Morning: 
 Renata opens the front desk at Harlow Street Tattoo Studio. A client walks in asking about their deposit from three months ago. 'Let me find your booking,' she says, rifling through a shared notes app that everyone on the team edits differently. The deposit is in there somewhere, but the format is inconsistent and the amount is unclear.
 
-Late Morning
+Late Morning: 
 Artist Marco finishes a session and asks Renata to note that his client wants a follow-up touch-up in six weeks. She adds it to a calendar, but there's no link between the appointment and the original session. 'If I'm not here that day, nobody will know the context,' she says.
 
-Lunch
+Lunch: 
 A client calls to reschedule. Renata pulls up the booking and realizes the artist assigned to it is on leave that week. 'We double-booked him again,' she sighs. Without visibility into each artist's schedule, conflicts go unnoticed until it's too late.
 
-Afternoon
+Afternoon: 
 The studio owner asks how much revenue came in this week. Renata adds up session prices from memory and scattered notes. 'This is probably close,' she says, handing over a rough figure. There's no reliable way to report on completed sessions, deposits collected, or outstanding balances.
 
-Evening
+Evening: 
 Before locking up, Renata notices a client is listed as booked for tomorrow but their deposit was never collected. Studio policy requires a deposit to hold any appointment. 'We could lose that slot if they don't show,' she says. Right now, nothing stops a booking from being confirmed without payment.
 
 
