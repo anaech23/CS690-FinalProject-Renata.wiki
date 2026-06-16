@@ -32,7 +32,7 @@
 * Must use dotnet version 10
 
 ### **Prototype**
-[See Image](https://github.com/anaech23/CS690-FinalProject-Renata.wiki.git)
+[See Image](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Prototype-Diagram)
 
 ### **Prioritization:**
 
