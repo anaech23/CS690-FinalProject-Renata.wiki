@@ -19,7 +19,7 @@ Before locking up, Renata notices a client is listed as booked for tomorrow but 
 
 ***
 ### **Business Requirements:**
-* The purpose of this project is to create a centralized system that allows for scheduling appointments, tracking client deposits, and reporting financial information that will eliminate scheduling errors, time-consuming deposit searches, and provide accurate studio revenue information.
+The purpose of this project is to create a centralized system that allows for scheduling appointments, tracking client deposits, and reporting financial information that will eliminate scheduling errors, time-consuming deposit searches, and provide accurate studio revenue information.
 
 ***
 
