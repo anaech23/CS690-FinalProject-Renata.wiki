@@ -90,3 +90,19 @@ The purpose of this project is to create a centralized system that allows for sc
 4. Generating Financial Reports
 * [FR-4.1 Track & Store Financial Data](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
 * [FR-4.2 Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
+
+***
+
+### **Domain Model:**
+
+***
+
+### **Activity Diagram:**
+
+***
+
+### **UI Design:**'***
+
+***
+
+### **Architecture:**
