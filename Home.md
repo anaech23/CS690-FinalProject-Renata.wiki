@@ -25,20 +25,20 @@ The purpose of this project is to create a centralized system that allows for sc
 
 ### **Use Cases & Functional Requirements:**
 1. Managing Client Deposits
-* [Search Client Deposits](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
-* [Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
+* [FR-1.1 Search Client Deposits](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
+* [FR-1.2 Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
 2. Scheduling Follow-Up Appointments
-* [Select Existing Booking for Follow-Up](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
-* [Link & Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
+* [FR-2.1 Select Existing Booking for Follow-Up](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
+* [FR-2.2 Link & Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
 3. Managing Artist Availability and Leave
-* [Log Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
-* [Block Scheduling During Artist Leave](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
+* [FR-3.1 Log Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
+* [FR-3.2 Block Scheduling During Artist Leave](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
 4. Generating Financial Reports
-* [Track & Store Financial Data](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
-* [Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
+* [FR-4.1 Track & Store Financial Data](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
+* [FR-4.2 Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
 5. Deposit Verification to Book Appointments
-* [Require Payment Details for Appointment Bookings](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
-* [Error Handling if Payment Details Not Entered](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
+* [FR-5.1 Require Payment Details for Appointment Bookings](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
+* [FR-5.2 Error Handling if Payment Details Not Entered](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
 
 ***
 
@@ -64,20 +64,20 @@ The purpose of this project is to create a centralized system that allows for sc
 
 **High:** Critical for baseline operations for the business (e.g., tracking revenue, artist availability & deposits for bookings)
 1. Managing Client Deposits
-* [Search Client Deposits](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
-* [Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
+* [FR-1.1 Search Client Deposits](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
+* [FR-1.2 Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
 3. Managing Artist Availability and Leave
-* [Log Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
-* [Block Scheduling During Artist Leave](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
+* [FR-3.1 Log Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
+* [FR-3.2 Block Scheduling During Artist Leave](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
 5. Deposit Verification to Book Appointments
-* [Require Payment Details for Appointment Bookings](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
-* [Error Handling if Payment Details Not Entered](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
+* [FR-5.1 Require Payment Details for Appointment Bookings](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
+* [FR-5.2 Error Handling if Payment Details Not Entered](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
 
 **Medium:** Rely on critical features but add value & ease to existing client needs
 
 2. Scheduling Follow-Up Appointments
-* [Select Existing Booking for Follow-Up](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
-* [Link & Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
+* [FR-2.1 Select Existing Booking for Follow-Up](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
+* [FR-2.2 Link & Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
 4. Generating Financial Reports
-* [Track & Store Financial Data](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
-* [Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
+* [FR-4.1 Track & Store Financial Data](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
+* [FR-4.2 Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
