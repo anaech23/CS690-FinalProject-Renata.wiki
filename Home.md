@@ -44,8 +44,17 @@ The purpose of this project is to create a centralized system that allows for sc
 
 
 ### **Non-Functional Requirements:**
-* **Integrity:** Ensures data is correct and consistent across the system and produces accurate information for revenue reports.
-* **Security:** Because sensitive data is being used within the system (e.g., client card information), data must be protected from attacks and unauthorized access.
+* **Security:**
+> * System must enforce role-based access control, requiring user authentication to restrict access to studio-wide financial reports to administrator accounts only.
+> > * Renata is managing studio revenue and deposit tracking. This requirement is appropriate because a tattoo studio employs multiple independent artists who should not have access to total earnings or other artists' financial data.
+
+* **Integrity:**
+> * System must maintain data integrity by ensuring that every deposit entry is structurally bound to a unique Client ID and Appointment ID
+> > * Renata's morning problem stems from a "shared notes app" where formatting is inconsistent, and data is easily lost. This requirement is appropriate because the system must guarantee that a deposit cannot exist floating in isolation without being attached to a specific person and a specific appointment date.
+
+* **Usability:**
+> * System's user interface must allow a user to complete a client deposit search or load the financial reporting view within 3 clicks from the main dashboard.
+> > * Renata's workday is ever-changing and fast-paced. She is handling phone calls, checking in walk-ins, and managing artists simultaneously. A deep, confusing menu layout would slow her down; therefore, keeping core tasks accessible within a few actions ensures she can update records efficiently without interrupting her workflow.
 
 ***
 
