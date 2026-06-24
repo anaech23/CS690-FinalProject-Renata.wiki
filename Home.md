@@ -45,7 +45,7 @@ The purpose of this project is to create a centralized system that allows for sc
 
 ### **Non-Functional Requirements:**
 **1. Security:**
-* Financial reports shall be accessible only to authorized administrative staff, including receptionists designated by the studio owner
+* Financial reports shall be accessible only to authorized administrative staff, including receptionists designated by the studio owner. Users select a role and enter a role-specific password; the system grants access to features based on the authenticated role.
 * Renata is managing studio revenue and deposit tracking. This requirement is appropriate because a tattoo studio employs multiple independent artists who should not have access to total earnings or other artists' financial data.
 
 **2. Integrity:**
