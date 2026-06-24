@@ -94,7 +94,7 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Domain Model:**
-![alt](<img width="985" height="486" alt="DomainModel" src="https://github.com/user-attachments/assets/89fbc1f4-1f48-442a-a2e9-15756df91e81" />)
+[See Image](url)
 ***
 
 ### **Activity Diagram:**
