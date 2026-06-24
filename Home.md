@@ -94,7 +94,7 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Domain Model:**
-[See Image](url)
+[See Image](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Domain-Model)
 ***
 
 ### **Activity Diagram:**
