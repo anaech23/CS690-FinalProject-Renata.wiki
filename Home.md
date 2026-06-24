@@ -24,21 +24,21 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Use Cases & Functional Requirements:**
-1. Track and Search Client Deposits
-* [FR-1.1 Search Client Deposits](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
+1. Deposit Management (Record & Verify Payments)
+* [FR-1.1 Verifying Deposit Before Appointment Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
 * [FR-1.2 Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
-2. Schedule Linked Follow-Up Sessions
-* [FR-2.1 Select Existing Booking for Follow-Up](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
-* [FR-2.2 Link & Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
-3. Manage Artist Schedules and Leave
-* [FR-3.1 Log Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
-* [FR-3.2 Block Scheduling During Artist Leave](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
-4. Generate Studio Financial Reports
-* [FR-4.1 Track & Store Financial Data](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
+2. Client History & Follow-up Session Tracking
+* [FR-2.1 Select & Link Existing Booking for Follow-Ups](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
+* [FR-2.2 Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
+3. Scheduling & Availability Control
+* [FR-3.1 Store Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
+* [FR-3.2 Block Overlapping Bookings on Artist Schedules](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
+4. Studio Reporting & Revenue Calculation
+* [FR-4.1 Calculating Revenue & Total Deposits Received](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
 * [FR-4.2 Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
-5. Book Appointment with Required Deposit
-* [FR-5.1 Require Payment Details for Appointment Bookings](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
-* [FR-5.2 Error Handling if Payment Details Not Entered](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
+5. Manage Client Bookings (Create / View / Confirm)
+* [FR-5.1 Create a Booking](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
+* [FR-5.2 Booking Validation & Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
 
 ***
 
@@ -72,23 +72,23 @@ The purpose of this project is to create a centralized system that allows for sc
 ### **Prioritization:**
 
 **High:** Critical for baseline operations for the business (e.g., tracking revenue, artist availability & deposits for bookings)
-1. Managing Client Deposits
-* [FR-1.1 Search Client Deposits](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
+1. Deposit Management (Record & Verify Payments)
+* [FR-1.1 Verifying Deposit Before Appointment Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
 * [FR-1.2 Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
-3. Managing Artist Availability and Leave
-* [FR-3.1 Log Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
-* [FR-3.2 Block Scheduling During Artist Leave](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
-5. Deposit Verification to Book Appointments
-* [FR-5.1 Require Payment Details for Appointment Bookings](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
-* [FR-5.2 Error Handling if Payment Details Not Entered](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
+3. Scheduling & Availability Control
+* [FR-3.1 Store Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
+* [FR-3.2 Block Overlapping Bookings on Artist Schedules](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
+5. Manage Client Bookings (Create / View / Confirm)
+* [FR-5.1 Create a Booking](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
+* [FR-5.2 Booking Validation & Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
 
 **Medium:** Rely on critical features but add value & ease to existing client needs
 
-2. Scheduling Follow-Up Appointments
-* [FR-2.1 Select Existing Booking for Follow-Up](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
-* [FR-2.2 Link & Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
-4. Generating Financial Reports
-* [FR-4.1 Track & Store Financial Data](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
+2. Client History & Follow-up Session Tracking
+* [FR-2.1 Select & Link Existing Booking for Follow-Ups](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
+* [FR-2.2 Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
+4. Studio Reporting & Revenue Calculation
+* [FR-4.1 Calculating Revenue & Total Deposits Received](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
 * [FR-4.2 Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
 
 ***
