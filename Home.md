@@ -94,15 +94,16 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Domain Model:**
-
+[text](url)
 ***
 
 ### **Activity Diagram:**
-
+[text](url)
 ***
 
-### **UI Design:**'***
-
+### **UI Design:**
+[text](url)
 ***
 
 ### **Architecture:**
+[text](url)
