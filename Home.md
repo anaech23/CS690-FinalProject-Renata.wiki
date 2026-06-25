@@ -78,14 +78,14 @@ The purpose of this project is to create a centralized system that allows for sc
 3. Scheduling & Availability Control
 * [FR-3.1 Store Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
 * [FR-3.2 Block Overlapping Bookings on Artist Schedules](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
-5. Manage Client Bookings (Create / View / Confirm)
-* [FR-5.1 Create a Booking](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
-* [FR-5.2 Booking Validation & Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
+5. Manage Client Appointments (Create / View / Confirm)
+* [FR-5.1 Create an Appointment](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
+* [FR-5.2 Appointment Validation & Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
 
 **Medium:** Rely on critical features but add value & ease to existing client needs
 
 2. Client History & Follow-up Session Tracking
-* [FR-2.1 Select & Link Existing Booking for Follow-Ups](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
+* [FR-2.1 Select & Link Existing Appointment for Follow-Ups](https://github.com/anaech23/CS690-FinalProject-Renata/issues/3)
 * [FR-2.2 Display Past Session Information](https://github.com/anaech23/CS690-FinalProject-Renata/issues/4)
 4. Studio Reporting & Revenue Calculation
 * [FR-4.1 Calculating Revenue & Total Deposits Received](https://github.com/anaech23/CS690-FinalProject-Renata/issues/7)
@@ -98,6 +98,15 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Activity Diagram:**
+[FR-1.1 Verifying Deposit Before Appointment Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.1-Verifying-Deposit-Before-Appointment-Confirmation)
+[FR-1.2 Record Deposit Amounts](url)
+[FR-2.1 Select & Link Existing Booking for Follow-Ups](url)
+[FR-2.2 Display Past Session Information](url)
+[FR-3.1 Store Artist Leave Dates](url)
+[FR-3.2 Block Overlapping Bookings on Artist Schedules](url)
+[FR-4.1 Calculating Revenue & Total Deposits Received](url)
+[FR-4.2 Generate Revenue Reports by Date Range](url)
+[text](url)
 [text](url)
 ***
 
