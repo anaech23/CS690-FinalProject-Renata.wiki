@@ -100,7 +100,7 @@ The purpose of this project is to create a centralized system that allows for sc
 ### **Activity Diagrams:**
 [FR-1.1 Verifying Deposit Before Appointment Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.1-Verifying-Deposit-Before-Appointment-Confirmation)
 ***
-[FR-1.2 Record Deposit Amounts](url)
+[FR-1.2 Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.2-Record-Deposit-Amounts)
 ***
 [FR-2.1 Select & Link Existing Appointment for Follow-Ups](url)
 ***
