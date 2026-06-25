@@ -92,26 +92,4 @@ The purpose of this project is to create a centralized system that allows for sc
 * [FR-4.2 Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
 
 ***
-
-### **Domain Model:**
-[See Image](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Domain-Model)
-***
-
-### **Activity Diagrams:**
-[UC_1: Deposit Management (Record & Verify Payments)](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/UC%E2%80%901:-Deposit-Management-(Record-&-Verify-Payments))
-***
-[UC-2: Client History & Follow-up Session Tracking](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.2-Record-Deposit-Amounts)
-***
-[UC-3: Scheduling & Availability Control](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/UC%E2%80%903:-Artist-Scheduling-&-Availability-Control)
-***
-[UC-4: Studio Reporting & Revenue Calculation](url)
-***
-[UC-5: Manage Client Appointments (Create / View / Confirm)](url)
-***
-
-### **UI Design:**
-[See Page](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/User-Interface-Design)
-***
-
-### **Architecture:**
-[See Page](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Architecture-Design)
+[Design](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Design)
