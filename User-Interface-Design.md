@@ -72,7 +72,6 @@
   System Action: Processing Gateway Transaction...
   ------------------------------------------------------
   STATUS: Deposit Successfully Added!
-  New transaction entry written to Payments Table.
  
   > Press [Enter] to return to Main Menu
 ```
