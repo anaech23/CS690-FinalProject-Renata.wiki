@@ -98,25 +98,15 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Activity Diagrams:**
-[FR-1.1 Verifying Deposit Before Appointment Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.1-Verifying-Deposit-Before-Appointment-Confirmation)
+[UC_1: Deposit Management (Record & Verify Payments)](URL)
 ***
-[FR-1.2 Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.2-Record-Deposit-Amounts)
+[UC-2: Client History & Follow-up Session Tracking](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.2-Record-Deposit-Amounts)
 ***
-[FR-2.1 Select & Link Existing Appointment for Follow-Ups](url)
+[UC-3: Scheduling & Availability Control](url)
 ***
-[FR-2.2 Display Past Session Information](url)
+[UC-4: Studio Reporting & Revenue Calculation](url)
 ***
-[FR-3.1 Store Artist Leave Dates](url)
-***
-[FR-3.2 Block Overlapping Appointments on Artist Schedules](url)
-***
-[FR-4.1 Calculating Revenue & Total Deposits Received](url)
-***
-[FR-4.2 Generate Revenue Reports by Date Range](url)
-***
-[FR-5.1 Create an Appointment](url)
-***
-[FR-5.2 Appointment Validation & Confirmation](url)
+[UC-5: Manage Client Appointments (Create / View / Confirm)](url)
 ***
 
 ### **UI Design:**
