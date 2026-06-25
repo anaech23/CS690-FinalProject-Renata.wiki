@@ -71,13 +71,13 @@ The purpose of this project is to create a centralized system that allows for sc
 
 ### **Prioritization:**
 
-**High:** Critical for baseline operations for the business (e.g., tracking revenue, artist availability & deposits for bookings)
+**High:** Critical for baseline operations for the business (e.g., tracking revenue, artist availability & deposits for appointments)
 1. Deposit Management (Record & Verify Payments)
 * [FR-1.1 Verifying Deposit Before Appointment Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/1)
 * [FR-1.2 Record Deposit Amounts](https://github.com/anaech23/CS690-FinalProject-Renata/issues/2)
 3. Scheduling & Availability Control
 * [FR-3.1 Store Artist Leave Dates](https://github.com/anaech23/CS690-FinalProject-Renata/issues/5)
-* [FR-3.2 Block Overlapping Bookings on Artist Schedules](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
+* [FR-3.2 Block Overlapping Appointments on Artist Schedules](https://github.com/anaech23/CS690-FinalProject-Renata/issues/6)
 5. Manage Client Appointments (Create / View / Confirm)
 * [FR-5.1 Create an Appointment](https://github.com/anaech23/CS690-FinalProject-Renata/issues/9)
 * [FR-5.2 Appointment Validation & Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/issues/10)
@@ -97,17 +97,26 @@ The purpose of this project is to create a centralized system that allows for sc
 [See Image](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Domain-Model)
 ***
 
-### **Activity Diagram:**
+### **Activity Diagrams:**
 [FR-1.1 Verifying Deposit Before Appointment Confirmation](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.1-Verifying-Deposit-Before-Appointment-Confirmation)
+***
 [FR-1.2 Record Deposit Amounts](url)
-[FR-2.1 Select & Link Existing Booking for Follow-Ups](url)
+***
+[FR-2.1 Select & Link Existing Appointment for Follow-Ups](url)
+***
 [FR-2.2 Display Past Session Information](url)
+***
 [FR-3.1 Store Artist Leave Dates](url)
-[FR-3.2 Block Overlapping Bookings on Artist Schedules](url)
+***
+[FR-3.2 Block Overlapping Appointments on Artist Schedules](url)
+***
 [FR-4.1 Calculating Revenue & Total Deposits Received](url)
+***
 [FR-4.2 Generate Revenue Reports by Date Range](url)
-[text](url)
-[text](url)
+***
+[FR-5.1 Create an Appointment](url)
+***
+[FR-5.2 Appointment Validation & Confirmation](url)
 ***
 
 ### **UI Design:**
