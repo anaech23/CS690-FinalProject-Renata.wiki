@@ -110,7 +110,7 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **UI Design:**
-[text](url)
+[See Page](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/User-Interface-Design)
 ***
 
 ### **Architecture:**
