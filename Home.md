@@ -92,4 +92,4 @@ The purpose of this project is to create a centralized system that allows for sc
 * [FR-4.2 Generate Revenue Reports by Date Range](https://github.com/anaech23/CS690-FinalProject-Renata/issues/8)
 
 ***
-[### Design](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Design)
+[Design](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Design)
