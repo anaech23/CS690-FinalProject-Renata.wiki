@@ -98,7 +98,7 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Activity Diagrams:**
-[UC_1: Deposit Management (Record & Verify Payments)](URL)
+[UC_1: Deposit Management (Record & Verify Payments)](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/UC%E2%80%901:-Deposit-Management-(Record-&-Verify-Payments))
 ***
 [UC-2: Client History & Follow-up Session Tracking](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/FR%E2%80%901.2-Record-Deposit-Amounts)
 ***
