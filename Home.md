@@ -114,4 +114,4 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Architecture:**
-[text](url)
+[See Page](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Architecture-Design)
