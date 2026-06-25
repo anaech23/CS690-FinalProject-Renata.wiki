@@ -27,7 +27,7 @@
   CREATE NEW APPOINTMENT [OPTION 1]
   ______________________________________________________
 
-  Client ID or Name    : Johnny Cash
+  Client ID or Name    : Ana Ech
   Artist ID            : 104
   Date & Time (24hr)   : 2026-10-15 14:00
   Session Type (Style) : Traditional / Full Sleeve
