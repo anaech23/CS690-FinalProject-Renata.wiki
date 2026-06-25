@@ -40,9 +40,7 @@
   ------------------------------------------------------
 
   STATUS: Success! Validation Passed.
-  New row successfully created in Appointments Table (isConfirmed == True).
-  [System Performance: Validation completed in 0.45s]
- 
+
   > Press [Enter] to return to Main Menu 
 ```
 ### Deposit Verification/Confirmation
@@ -60,7 +58,6 @@
   ------------------------------------------------------
 
   STATUS: Confirmed!
-  Appointment status successfully updated to Confirmed (isConfirmed == True).
  
   > Press [Enter] to return to Main Menu 
 ```
