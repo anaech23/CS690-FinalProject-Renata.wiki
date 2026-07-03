@@ -14,7 +14,7 @@ Before initializing compilation paths, confirm your workstation is configured wi
 git clone https://github.com/YOUR_GITHUB_USERNAME/HarlowStTattooStudio.git
 
 # 2. Shift active shell directory into the root path configuration
-cd HarlowStTattooStudio
+cd CS690-FinalProject-Renata
 
 # 3. Pull missing project dependencies and run compilation checks
 dotnet build
