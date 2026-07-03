@@ -11,7 +11,7 @@ Before initializing compilation paths, confirm your workstation is configured wi
 
 ```bash
 # 1. Download project repository structure locally
-git clone <https://github.com/your-username/HarlowStTattooStudio.git>
+git clone https://github.com/your-username/HarlowStTattooStudio.git
 
 # 2. Shift active shell directory into the root path configuration
 cd HarlowStTattooStudio
