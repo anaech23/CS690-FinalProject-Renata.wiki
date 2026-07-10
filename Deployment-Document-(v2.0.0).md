@@ -14,15 +14,14 @@ Users may download the latest published release zip file from the GitHub Release
 3. Run the included console application executable.
 
 ## Step-by-Step Local Environment Build Routine
-
 ```bash
-# 1. Clone the project repository
+1. Clone the project repository
 git clone https://github.com/anaech23/HarlowStTattooStudio.git
 
-# 2. Navigate to the project folder
+2. Navigate to the project folder
 cd CS690-FinalProject-Renata
 
-# 3. Build the application
+3. Build the application
 dotnet build
 
 # 4. Launch the application
