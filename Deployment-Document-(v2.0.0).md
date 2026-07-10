@@ -24,6 +24,6 @@ cd CS690-FinalProject-Renata
 3. Build the application
 dotnet build
 
-# 4. Launch the application
+4. Launch the application
 dotnet run
 
