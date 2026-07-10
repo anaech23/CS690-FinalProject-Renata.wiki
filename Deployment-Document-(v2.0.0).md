@@ -9,9 +9,9 @@ First, ensure your workstation meets the following requirement:
 ## GitHub Release Download Option
 Users may download the latest published release zip file from the GitHub Releases page (v2.0.0).
 
-1. Download the latest `.zip` release package.
-2. Extract the contents of the ZIP file.
-3. Run the included console application executable.
+1. Download the latest `.zip` release package
+2. Extract the contents of the ZIP file
+3. Run the included console application executable
 
 ## Step-by-Step Local Environment Build Routine
 ```bash
