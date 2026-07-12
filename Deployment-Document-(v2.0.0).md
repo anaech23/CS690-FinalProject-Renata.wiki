@@ -1,17 +1,17 @@
 # Software Deployment
 
-Follow the setup and execution procedures below to deploy and run the management system.
+Follow the steps below to set up and run the Harlow St. Tattoo Studio Management System.
 
 ## System Prerequisites
-First, ensure your workstation meets the following requirement:
-* **Required SDK Environment:** Microsoft .NET 10.0 SDK framework package or later.
+* Environment: Microsoft .NET 10.0 Runtime or later
+* Download: If you are not a developer, you only need the .NET Runtime installed to run the application
 
 ## GitHub Release Download Option
 Users may download the latest published release zip file from the GitHub Releases page (v2.0.0).
 
 1. Download the latest `.zip` release package
 2. Extract the contents of the ZIP file
-3. Run the included console application executable
+3. Run the HarlowStTattooStudio.exe file
 
 ## Step-by-Step Local Environment Build Routine
 ```bash
