@@ -2,7 +2,7 @@
 This console-based application manages daily studio operations. It is designed to be quick and keyboard-driven.
 
 ## How to Navigate
-For each menu, type the number that corresponds to your selected item
+For each menu, type the number that corresponds to your selected item. Please reference information below on how to use this system.
 
 ## Features:
 * Manage Clients: Add or view client details
@@ -14,16 +14,9 @@ For each menu, type the number that corresponds to your selected item
 ### Main Menu:
 <img width="520" height="457" alt="image" src="https://github.com/user-attachments/assets/92bb5fc8-c347-4ca6-81cf-f50f13a2ba36" />
 
+***
+
 ### Adding a Client
-
-
-
-
-* Select 
-
-
-
-
 * Navigate to the Clients Menu:
 <img width="520" height="457" alt="image" src="https://github.com/user-attachments/assets/d00eaeca-6046-4fe0-8dcc-56e08b01a94b" />
 
@@ -31,6 +24,8 @@ For each menu, type the number that corresponds to your selected item
 * Select "[1] Add Client" & Follow Prompts
 <img width="412" height="337" alt="image" src="https://github.com/user-attachments/assets/1198b819-67c7-4eca-ae5e-23958cad7bb6" />
 
+
+***
 
 ### Adding an Appointment
 * Navigate to the Artist Menu first to reference Artist IDs for scheduling. Currently, there are four active artists
