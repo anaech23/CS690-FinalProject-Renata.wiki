@@ -1,7 +1,7 @@
-### ## System Architecture
-### * **User Interface (Presentation Layer):** Provides the terminal-based interaction layer for studio staff to manage clients, appointments, payments, artists, and leave requests
-### * **Business Logic:** Implements the application's core functionality, including appointment scheduling, artist availability checks, deposit verification, payment processing, and revenue calculations, while enforcing business rules
-### * **Data Layer:** Stores application data using C# collections (List<T>) within the `StudioData` class. Manages collections of **Clients**, **Artists**, **Appointments**, **Leaves**, and **Payments**, along with ID counters for creating new records. Data exists only while the application is running and is not persisted after it closes
+## System Architecture
+* **User Interface (Presentation Layer):** Provides the terminal-based interaction layer for studio staff to manage clients, appointments, payments, artists, and leave requests
+* **Business Logic:** Implements the application's core functionality, including appointment scheduling, artist availability checks, deposit verification, payment processing, and revenue calculations, while enforcing business rules
+* **Data Layer:** Stores application data using C# collections (List<T>) within the `StudioData` class. Manages collections of **Clients**, **Artists**, **Appointments**, **Leaves**, and **Payments**, along with ID counters for creating new records. Data exists only while the application is running and is not persisted after it closes
 
 ## Project Structure
 * **`Data/`:** Contains the persistence logic and `StudioData.cs`
