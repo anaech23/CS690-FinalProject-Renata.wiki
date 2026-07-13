@@ -65,7 +65,7 @@ The purpose of this project is to create a centralized system that allows for sc
 ***
 
 ### **Prototype**
-[See Image](https://github.com/anaech23/CS690-FinalProject-Renata/wiki/Prototype-Diagram)
+<img width="842" height="749" alt="image" src="https://github.com/user-attachments/assets/1f45c4b4-ba9f-4b6c-9f96-254e61ffc455" />
 
 ***
 
