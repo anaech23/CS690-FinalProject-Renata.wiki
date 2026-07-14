@@ -4,7 +4,7 @@
 * **Data Layer:** Uses a `StudioData` class to hold application data in memory using C# collections (List<T>). The class includes methods to serialize the entire state of the application to a JSON file (`studio_data.json`) and deserialize it back into memory, ensuring data persistence across application sessions.
 
 ## Project Structure
-* **`Data/`:** Contains the persistence logic and `StudioData.cs`
+* **`Data/`:** Contains the persistence logic in `StudioData.cs`
 * **`DomainModel/`:** Holds core entities such as `Appointment`, `Artist`, `Client`, and `Payment`
 * **`Services/`:** Implements the business logic layer, containing service-specific classes like `AppointmentService.cs`, `PaymentService.cs`, and `ReportService.cs`
 * **`Menus/`:** Implements the user interface layer, containing classes like `AppointmentMenu`, `PaymentMenu`, and `ReportMenu`
