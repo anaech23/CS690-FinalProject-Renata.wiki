@@ -6,7 +6,7 @@ For each menu, type the number that corresponds to your selected item. Please re
 
 ## Features:
 * Manage Clients: Add or view client details
-* Manage Appointments: Create, list, or cancel appointments and follow-ups, confirm appoinnments
+* Manage Appointments: Create, list, or cancel appointments and follow-ups, confirm appointments
 * Manage Artist Schedules: Track time off
 * Manage Payments: Record deposits or full payments for appointments
 * View Reports: Get revenue summaries and data by data range and type (password-protected for security)
